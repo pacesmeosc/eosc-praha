@@ -4,6 +4,8 @@
 **Instituce:** Institut pro Spekulativní Mykologii, Nová Atlantis  
 **Datum:** 29. března 2026  
 
+uprava
+
 ---
 
 ### Abstrakt
